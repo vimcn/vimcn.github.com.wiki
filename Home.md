@@ -1,1 +1,3 @@
-Welcome to the vimcn.github.com wiki!
+# 关于 Vim 中文团队
+
+Vim 中文团队是一个业余兴趣小组，由 Vim 爱好者组成，推荐、推广优秀脚本，并翻译对应文档。
