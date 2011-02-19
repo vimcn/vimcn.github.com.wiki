@@ -1,5 +1,4 @@
-
-h2. Vim Script 翻译计划(Plan)
+h1. Vim Script 翻译计划(Plan)
 
 | ID | *Plugin* | *Home Page(cnx)* | *Doc(cnx)* | *Translator* |
 | #1879 | "acp.vim":http://www.vim.org/scripts/script.php?script_id=1879 | | "acp.cnx":http://code.google.com/p/vim-script-cn/source/browse/trunk/doc/acp.cnx (v2.14.1) | volcanowill |
