@@ -13,7 +13,7 @@ h1. Vim Script 翻译计划(Plan)
 | #521 | "mru.vim":http://www.vim.org/scripts/script.php?script_id=521 | "mru.vim#521":http://vim-script-cn.googlecode.com/svn/trunk/intro/script_521_MRU.html(v3.3) | | hotoo.cn |
 | #39 | matchit | "matchit#39":http://vim-script-cn.googlecode.com/svn/trunk/intro/script_39.matchit.html | matchit.cnx (ing...) | hotoo.cn |
 | #2620 | "NeoComplCache":http://www.vim.org/scripts/script.php?script_id=2620 "2":http://github.com/Shougo/neocomplcache | | | |
-| #1658 | NERD_tree | "NERD_tree#1658":http://vim-script-cn.googlecode.com/svn/trunk/intro/script_1658.NERD_tree.html | NERD_tree.cnx (ing...) | hoto.cn, admin.cloud |
+| #1658 | NERD_tree | "NERD_tree#1658":http://vim-script-cn.googlecode.com/svn/trunk/intro/script_1658.NERD_tree.html | "NERD_tree.cnx":https://github.com/vimcn/NERD_tree.vim.cnx/blob/master/doc/NERD_tree.cnx (v4.1.0) | hotoo.cn, admin.cloud |
 | #2801 | NERD_tree Project | "NERD_tree_Project#2801":http://vim-script-cn.googlecode.com/svn/trunk/intro/script_2801.NERD_tree_Project.html | | |
 | #1520 | "OmniCppComplete":http://www.vim.org/scripts/script.php?script_id=1520 | | | |
 | #69 | "Project":http://www.vim.org/scripts/script.php?script_id=69 | | "project.cnx":http://code.google.com/p/vim-script-cn/source/browse/trunk/doc/project.cnx(v1.4.1) | Denven |
